@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Override react-big-calendar styles to fit our design */
+.rbc-calendar {
+  font-family: inherit;
+}
+.rbc-header {
+  @apply text-xs font-medium text-gray-500 py-2;
+}
+.rbc-today {
+  @apply bg-blue-50;
+}
+.rbc-off-range-bg {
+  @apply bg-gray-50;
+}
+.rbc-event {
+  @apply text-xs;
+}
